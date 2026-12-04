@@ -1,26 +1,26 @@
 date|stock_name|event_type|event_category|days_until_event|is_earnings|details
 2026-12-04|Lundin Mining Corporation|Ex-Date|Dividend|-1|False|0.2 SEK
-2027-01-05|Coffee Stain Group B|Ex-Date|Dividend|22|False|0.17 SEK
 2027-01-05|Asmodee Group B|Ex-Date|Dividend|22|False|0.45 SEK
+2027-01-05|Coffee Stain Group B|Ex-Date|Dividend|22|False|0.17 SEK
 2027-01-11|Fabege|Ex-Date|Dividend|26|False|0.55 SEK
 2027-01-21|Essity B|Earnings Report|Earnings-FY|34|True|Fourth quarter earnings results
 2027-01-22|Investor B|Earnings Report|Earnings-FY|35|True|Fourth quarter earnings results
 2027-01-27|Nordnet|Earnings Report|Earnings-FY|38|True|Fourth quarter earnings results
-2027-01-28|ABB|Earnings Report|Earnings-FY|39|True|Fourth quarter earnings results
 2027-01-28|Hexagon B|Earnings Report|Earnings-FY|39|True|Fourth quarter earnings results
 2027-01-28|Axfood|Earnings Report|Earnings-FY|39|True|Fourth quarter earnings results
-2027-01-29|Electrolux B|Earnings Report|Earnings-FY|40|True|Fourth quarter earnings results
+2027-01-28|ABB|Earnings Report|Earnings-FY|39|True|Fourth quarter earnings results
 2027-01-29|Lifco B|Earnings Report|Earnings-FY|40|True|Fourth quarter earnings results
 2027-01-29|SCA B|Earnings Report|Earnings-FY|40|True|Fourth quarter earnings results
+2027-01-29|Electrolux B|Earnings Report|Earnings-FY|40|True|Fourth quarter earnings results
 2027-01-29|Skanska B|Earnings Report|Earnings-FY|40|True|Fourth quarter earnings results
-2027-02-03|JM|Earnings Report|Earnings-FY|43|True|Fourth quarter earnings results
 2027-02-03|Securitas B|Earnings Report|Earnings-FY|43|True|Fourth quarter earnings results
+2027-02-03|JM|Earnings Report|Earnings-FY|43|True|Fourth quarter earnings results
+2027-02-04|Telia Company|Ex-Date|Dividend|44|False|0.52 SEK
 2027-02-04|Volvo Car B|Earnings Report|Earnings-FY|44|True|Fourth quarter earnings results
 2027-02-04|New Wave Group B|Earnings Report|Earnings-FY|44|True|Fourth quarter earnings results
-2027-02-04|Telia Company|Ex-Date|Dividend|44|False|0.52 SEK
 2027-02-04|Telia Company|Ex-Date|Dividend|44|False|0.05 EUR
-2027-02-05|SAAB B|Earnings Report|Earnings-FY|45|True|Fourth quarter earnings results
 2027-02-05|AAK|Earnings Report|Earnings-FY|45|True|Fourth quarter earnings results
+2027-02-05|SAAB B|Earnings Report|Earnings-FY|45|True|Fourth quarter earnings results
 2027-02-09|Latour, Investmentab B|Earnings Report|Earnings-FY|47|True|Fourth quarter earnings results
 2027-02-11|Embracer Group B|Earnings Report|Earnings-Q3|49|True|Third quarter earnings results
 2027-02-12|Castellum|Earnings Report|Earnings-FY|50|True|Fourth quarter earnings results
