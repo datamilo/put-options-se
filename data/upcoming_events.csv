@@ -5,25 +5,25 @@ date|stock_name|event_type|event_category|days_until_event|is_earnings|details
 2027-01-21|Essity B|Earnings Report|Earnings-FY|30|True|Fourth quarter earnings results
 2027-01-22|Investor B|Earnings Report|Earnings-FY|31|True|Fourth quarter earnings results
 2027-01-27|Nordnet|Earnings Report|Earnings-FY|34|True|Fourth quarter earnings results
-2027-01-28|ABB|Earnings Report|Earnings-FY|35|True|Fourth quarter earnings results
 2027-01-28|Hexagon B|Earnings Report|Earnings-FY|35|True|Fourth quarter earnings results
 2027-01-28|Axfood|Earnings Report|Earnings-FY|35|True|Fourth quarter earnings results
+2027-01-28|ABB|Earnings Report|Earnings-FY|35|True|Fourth quarter earnings results
 2027-01-29|Lifco B|Earnings Report|Earnings-FY|36|True|Fourth quarter earnings results
-2027-01-29|Skanska B|Earnings Report|Earnings-FY|36|True|Fourth quarter earnings results
-2027-01-29|Electrolux B|Earnings Report|Earnings-FY|36|True|Fourth quarter earnings results
 2027-01-29|SCA B|Earnings Report|Earnings-FY|36|True|Fourth quarter earnings results
+2027-01-29|Electrolux B|Earnings Report|Earnings-FY|36|True|Fourth quarter earnings results
+2027-01-29|Skanska B|Earnings Report|Earnings-FY|36|True|Fourth quarter earnings results
 2027-02-03|Securitas B|Earnings Report|Earnings-FY|39|True|Fourth quarter earnings results
 2027-02-03|JM|Earnings Report|Earnings-FY|39|True|Fourth quarter earnings results
-2027-02-04|New Wave Group B|Earnings Report|Earnings-FY|40|True|Fourth quarter earnings results
-2027-02-04|Volvo Car B|Earnings Report|Earnings-FY|40|True|Fourth quarter earnings results
 2027-02-04|Telia Company|Ex-Date|Dividend|40|False|0.05 EUR
 2027-02-04|Telia Company|Ex-Date|Dividend|40|False|0.52 SEK
-2027-02-05|SAAB B|Earnings Report|Earnings-FY|41|True|Fourth quarter earnings results
+2027-02-04|Volvo Car B|Earnings Report|Earnings-FY|40|True|Fourth quarter earnings results
+2027-02-04|New Wave Group B|Earnings Report|Earnings-FY|40|True|Fourth quarter earnings results
 2027-02-05|AAK|Earnings Report|Earnings-FY|41|True|Fourth quarter earnings results
+2027-02-05|SAAB B|Earnings Report|Earnings-FY|41|True|Fourth quarter earnings results
 2027-02-09|Latour, Investmentab B|Earnings Report|Earnings-FY|43|True|Fourth quarter earnings results
 2027-02-11|Embracer Group B|Earnings Report|Earnings-Q3|45|True|Third quarter earnings results
-2027-02-12|Fastighets AB Balder B|Earnings Report|Earnings-FY|46|True|Fourth quarter earnings results
 2027-02-12|Castellum|Earnings Report|Earnings-FY|46|True|Fourth quarter earnings results
+2027-02-12|Fastighets AB Balder B|Earnings Report|Earnings-FY|46|True|Fourth quarter earnings results
 2027-02-17|NIBE Industrier B|Earnings Report|Earnings-FY|49|True|Fourth quarter earnings results
 2027-02-25|Orrön Energy|Earnings Report|Earnings-FY|55|True|Fourth quarter earnings results
 2027-03-04|Elekta B|Ex-Date|Dividend|60|False|1.2 SEK
